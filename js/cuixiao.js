@@ -52,10 +52,14 @@ const arr1 = [
 
 const arr = [
   { index: 0, isCost: false, time: '2026.08.31', name: '结余', cost: 3334.15, purpose: '结余' },
-  { index: 47, time: '2025.08.31', name: '退班费（潘芊奕）', isNew: true, cost: -74, purpose: '班级需要' },
-  { index: 48, time: '2025.08.24', name: '开学大扫除物品', isNew: true, cost: -48.27, purpose: '班级需要' },
-  { index: 49, time: '2025.08.26', name: '姓名贴', isNew: true, cost: -179.73, purpose: '班级需要' },
-  { index: 50, time: '2025.08.29', name: '入学装饰物品', isNew: true, cost: -12.5, purpose: '班级需要' },
+  { index: 47, time: '2025.08.31', name: '退班费（潘芊奕）', cost: -74, purpose: '班级需要' },
+  { index: 48, time: '2025.08.24', name: '开学大扫除物品', cost: -48.27, purpose: '班级需要' },
+  { index: 49, time: '2025.08.26', name: '姓名贴', cost: -179.73, purpose: '班级需要' },
+  { index: 50, time: '2025.08.29', name: '入学装饰物品', cost: -12.5, purpose: '班级需要' },
+  { index: 51, time: '2025.09.07', name: '讲桌桌垫', isNew: true, cost: -23, purpose: '班级需要' },
+  { index: 52, time: '2025.09.07', name: '消防专题安全板报', isNew: true, cost: -129, purpose: '班级需要' },
+  { index: 52, time: '2025.09.07', name: '班级文化墙装饰', isNew: true, cost: -23.9, purpose: '班级需要' },
+  { index: 52, time: '2025.09.10', name: '亮点语文数学试卷45套(1套给老师)', isNew: true, cost: -1350, purpose: '班级需要' },
 
 ]
 
