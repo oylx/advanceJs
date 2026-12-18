@@ -58,8 +58,8 @@ const arr = [
   { index: 50, time: '2025.08.29', name: '入学装饰物品', cost: -12.5, purpose: '班级需要' },
   { index: 51, time: '2025.09.07', name: '讲桌桌垫', isNew: true, cost: -23, purpose: '班级需要' },
   { index: 52, time: '2025.09.07', name: '消防专题安全板报', isNew: true, cost: -129, purpose: '班级需要' },
-  { index: 52, time: '2025.09.07', name: '班级文化墙装饰', isNew: true, cost: -23.9, purpose: '班级需要' },
-  { index: 52, time: '2025.09.10', name: '亮点语文数学试卷45套(1套给老师)', isNew: true, cost: -1350, purpose: '班级需要' },
+  { index: 53, time: '2025.09.07', name: '班级文化墙装饰', isNew: true, cost: -23.9, purpose: '班级需要' },
+  { index: 54, time: '2025.09.10', name: '亮点语文数学试卷45套(1套给老师)', isNew: true, cost: -1350, purpose: '班级需要' },
 
 ]
 
